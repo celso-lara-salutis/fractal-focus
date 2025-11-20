@@ -1,0 +1,7 @@
+{
+  "name": "Foco Fractal",
+  "description": "Uma ferramenta educacional interativa para aprender sobre fractais e a filosofia do Foco Fractal na organização e na vida pessoal.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
